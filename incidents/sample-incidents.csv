@@ -1,0 +1,4 @@
+incident_id,application,summary,category,known_error,assignment_group,status
+INC-1001,EMP_PORTAL,Employee profile page returns HTTP 500,Application,EMP-101,App Support,Resolved
+INC-1002,EMP_PORTAL,Leave notification delayed,Integration,EMP-205,Middleware Support,Resolved
+INC-1003,EMP_PORTAL,Leave request rejected for invalid date range,Application,EMP-310,App Support,Closed

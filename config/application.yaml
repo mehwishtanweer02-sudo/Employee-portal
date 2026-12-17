@@ -1,0 +1,14 @@
+application:
+  code: EMP_PORTAL
+  name: Employee Portal
+services:
+  api:
+    name: employee-portal-api
+    port: 8080
+    database_env: EMPLOYEE_DB_URL
+  worker:
+    name: notification-worker
+    queue: leave-notifications
+database:
+  name: employee-db
+  engine: PostgreSQL
